@@ -1,0 +1,35 @@
+
+:root {
+
+    --color-fondo:        #0f0f13;
+    --color-superficie:   #1a1a24;
+    --color-borde:        #2e2e40;
+    --color-acento:       #ff6b35;
+    --color-acento-suave: #ff8c5a;
+    --color-texto:        #e8e8f0;
+    --color-texto-suave:  #8888a8;
+    --color-exito:        #22c55e;
+    --color-error:        #ef4444;
+
+    --fuente-titulo: Georgia, serif;       
+    --fuente-cuerpo: system-ui, sans-serif; 
+
+    --t-sm:  0.875rem;   
+    --t-md:  1rem;       
+    --t-lg:  1.25rem;    
+    --t-xl:  1.75rem;    
+    --t-xxl: 2.5rem;    
+
+    --xs:  4px;
+    --sm:  8px;
+    --md:  16px;
+    --lg:  24px;
+    --xl:  40px;
+    --xxl: 64px;
+
+    --radio:  8px;
+    --pill:   999px;
+    --sombra: 0 2px 12px rgba(0,0,0,0.35);
+    --sombra-acento: 0 4px 20px rgba(255,107,53,0.3);
+    --trans:  0.2s ease;
+}

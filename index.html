@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB GÓMEZ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>WEB <span>GÓMEZ</span> !</h1>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+
+            <article>
+                <h2>¿Qué es esta página?</h2>
+                <p>
+                    Esta página muestra cómo HTML, CSS y JavaScript trabajan juntos.
+                    Cada tecnología tiene su rol: HTML pone la estructura,
+                    CSS aplica el diseño y JavaScript agrega interactividad.
+                </p>
+
+                <button class="btn btn-secundario" id="btn-info">
+                    Mostrar más información
+                </button>
+
+                <p id="texto-extra" class="oculto">
+                    ¡Este texto estaba escondido! JavaScript cambió su clase CSS
+                    de "oculto" a "visible" cuando hiciste clic en el botón.
+                    Así es como funciona la interactividad básica en la web.
+                </p>
+            </article>
+
+        </section>
+
+        <section id="contacto">
+
+            <h2>Formulario de Contacto</h2>
+
+            <form action="#" method="POST" id="formulario">
+
+                <div class="campo" id="campo-nombre">
+                    <label for="nombre">Nombre completo</label>
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Ej: Jose Gomez"
+                    >
+                    <span class="error-campo" id="error-nombre">El nombre no puede estar vacío</span>
+                </div>
+
+                <div class="campo" id="campo-correo">
+                    <label for="correo">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="Ej: jose@gmail.com"
+                    >
+                    <span class="error-campo" id="error-correo">Escribe un correo válido (ej: nombre@email.com)</span>
+                </div>
+
+                <div class="campo" id="campo-clave">
+                    <label for="clave">Contraseña</label>
+                    <input
+                        type="password"
+                        id="clave"
+                        name="clave"
+                        placeholder="Mínimo 8 caracteres"
+                    >
+                    <span class="error-campo" id="error-clave">La contraseña debe tener al menos 8 caracteres</span>
+                </div>
+
+                <div class="grupo-checkbox" id="campo-terminos">
+                    <input type="checkbox" id="terminos" name="terminos" required>
+                    <label for="terminos">
+                        Acepto los términos y condiciones de uso de este sitio
+                    </label>
+                </div>
+
+                <div class="separador"></div>
+
+                <button type="submit" class="btn">
+                    Enviar formulario
+                </button>
+
+                <p id="mensaje"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Creado por Jose Gomez &mdash; HTML, CSS y JavaScript</p>
+        <span class="footer-badge">Desarrollo Web</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
